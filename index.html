@@ -1,167 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="KDBOY Technologies - Engineering Tomorrow.">
-
-    <title>KDBOY Technologies | Engineering Tomorrow</title>
-
-    <link rel="stylesheet" href="css/style.css">
-
-    <script src="js/script.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="KDBOY Technologies — Full Stack Developer and Software Engineer.">
+<title>KDBOY Technologies | Engineering Tomorrow</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
 </head>
-
 <body>
+<header class="header">
+<nav class="navbar">
+<a href="#home" class="brand">
+<span class="brand-symbol">KD</span>
+<span class="brand-name">KDBOY<small>TECHNOLOGIES</small></span>
+</a>
+<button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<ul class="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div class="nav-actions">
+<button class="theme-toggle" aria-label="Switch color theme" title="Switch theme">☼</button>
+<a href="#contact" class="nav-button">Start a project →</a>
+</div>
+</nav>
+</header>
 
-    <!-- HEADER -->
-    <header class="header">
-        <nav class="navbar">
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<span class="eyebrow">KDBOY TECHNOLOGIES</span>
+<h1>Engineering<br>Tomorrow.</h1>
+<p>I'm a Full Stack Developer and Software Engineer building modern web applications, useful digital platforms and reliable software experiences.</p>
+<div class="hero-buttons">
+<a href="#projects" class="btn btn-primary">Explore my work →</a>
+<a href="#contact" class="btn btn-outline">Get in touch →</a>
+</div>
+</div>
+<div class="hero-visual" aria-label="KDBOY monogram"></div>
+</section>
 
-            <a href="#home" class="brand">
-                <span class="brand-symbol">KD</span>
-                <span class="brand-name">
-                    KDBOY
-                    <small>TECHNOLOGIES</small>
-                </span>
-            </a>
+<section class="about section" id="about">
+<div class="section-kicker">01 / ABOUT</div>
+<div class="section-heading"><h2>About Me</h2></div>
+<div class="about-content">
+<h3>Building ideas into digital experiences.</h3>
+<p>I am a Full Stack Developer and Software Engineer interested in designing and developing practical software solutions. I work across frontend and backend technologies, turning ideas and requirements into functional web experiences.</p>
+<p>My focus is on writing maintainable code, learning continuously and building products that solve real problems.</p>
+</div>
+</section>
 
-            <button class="menu-toggle" aria-label="Open menu">
-                ☰
-            </button>
+<section class="services section" id="services">
+<div class="section-kicker">02 / WHAT I DO</div>
+<div class="section-heading"><h2>Services</h2></div>
+<div class="service-grid">
+<article class="service-card"><span class="service-icon">⌘</span><h3>Web Development</h3><p>Responsive, accessible and modern websites and web applications.</p></article>
+<article class="service-card"><span class="service-icon">◇</span><h3>Frontend Engineering</h3><p>Interactive user interfaces built with modern frontend technologies.</p></article>
+<article class="service-card"><span class="service-icon">◎</span><h3>Backend Development</h3><p>Application logic, server-side development and database integration.</p></article>
+</div>
+</section>
 
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#products">Products</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+<section class="skills section" id="skills">
+<div class="section-kicker">03 / TECHNOLOGIES</div>
+<div class="section-heading"><h2>Technical Skills</h2></div>
+<div class="skills-grid">
+<article class="skill-card"><h3>Frontend</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li></ul></article>
+<article class="skill-card"><h3>Backend</h3><ul><li>Python</li><li>Node.js</li><li>PHP</li></ul></article>
+<article class="skill-card"><h3>Database</h3><ul><li>SQL</li><li>MySQL</li></ul></article>
+<article class="skill-card"><h3>Tools</h3><ul><li>Git</li><li>GitHub</li></ul></article>
+</div>
+</section>
 
-            <a href="#contact" class="nav-button">
-                Start a project →
-            </a>
+<section class="products section" id="projects">
+<div class="section-kicker">04 / SELECTED WORK</div>
+<div class="section-heading"><h2>Featured Project</h2></div>
+<div class="product-grid">
+<article class="product-card">
+<div class="product-symbol">C</div>
+<span class="project-type">FRONTEND DEVELOPMENT</span>
+<h3>COELS</h3>
+<p>College of Education and Legal Studies — a web frontend presenting applicant, student and staff portals, academic schools and programmes, and consultancy services.</p>
+<div class="tech-list"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span></div>
+<div class="project-actions">
+<button class="btn btn-outline project-details" type="button">Project details</button>
+<a class="btn btn-primary" href="https://github.com/kdboy3333/coels-frontend" target="_blank" rel="noopener noreferrer">View source ↗</a>
+</div>
+</article>
+</div>
+</section>
 
-        </nav>
-    </header>
+<section class="contact section" id="contact">
+<div class="section-kicker">05 / CONTACT</div>
+<div class="section-heading"><h2>Let's Build Something.</h2></div>
+<p>Have a project idea or want to discuss a development opportunity? Get in touch through GitHub.</p>
+<a class="btn btn-primary" href="https://github.com/kdboy3333" target="_blank" rel="noopener noreferrer">Visit my GitHub ↗</a>
+</section>
+</main>
 
+<footer class="footer">
+<div class="footer-brand">KDBOY TECHNOLOGIES</div>
+<p>ENGINEERING TOMORROW.</p>
+<a href="https://github.com/kdboy3333" target="_blank" rel="noopener noreferrer">GitHub</a>
+<p class="copyright">© 2026 KDBOY Technologies. All rights reserved.</p>
+</footer>
 
-    <!-- HERO -->
-    <main>
-
-        <section class="hero" id="home">
-
-            <div class="hero-content">
-
-                <span class="eyebrow">
-                    KDBOY TECHNOLOGIES
-                </span>
-
-                <h1>
-                    Engineering<br>
-                    Tomorrow.
-                </h1>
-
-                <p>
-                    We build modern software, intelligent platforms
-                    and digital experiences for a connected world.
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a href="#products" class="btn btn-primary">
-                        Explore our work →
-                    </a>
-
-                    <a href="#contact" class="btn btn-outline">
-                        Start a project →
-                    </a>
-
-                </div>
-
-            </div>
-
-            <div class="hero-visual">
-                <!-- KDBOY metallic artwork goes here -->
-            </div>
-
-        </section>
-
-
-        <!-- SERVICES -->
-        <section class="services" id="services">
-
-            <article class="service-card">
-                <span class="service-icon">⌘</span>
-                <h3>Software Engineering</h3>
-                <p>Building scalable and reliable web solutions.</p>
-            </article>
-
-            <article class="service-card">
-                <span class="service-icon">◇</span>
-                <h3>Digital Products</h3>
-                <p>Creating innovative products for global users.</p>
-            </article>
-
-            <article class="service-card">
-                <span class="service-icon">◎</span>
-                <h3>AI & Innovation</h3>
-                <p>Harnessing AI for a smarter tomorrow.</p>
-            </article>
-
-        </section>
-
-
-        <!-- PRODUCTS -->
-        <section class="products" id="products">
-
-            <div class="section-heading">
-                <h2>Our Products</h2>
-                <a href="#products">Explore all products →</a>
-            </div>
-
-            <div class="product-grid">
-
-                <article class="product-card">
-                    <div class="product-symbol">C</div>
-                    <h3>COELS</h3>
-                    <p>Connect. Collaborate. Grow.</p>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-symbol">A</div>
-                    <h3>TAVORA</h3>
-                    <p>Build. Scale. Thrive.</p>
-                </article>
-
-                <article class="product-card">
-                    <div class="product-symbol">✳</div>
-                    <h3>AI PROJECT</h3>
-                    <p>Intelligent Solutions. Limitless Possibilities.</p>
-                </article>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-    <footer class="footer" id="contact">
-
-        <div class="footer-brand">
-            KDBOY TECHNOLOGIES
-        </div>
-
-        <p>ENGINEERING TOMORROW.</p>
-
-        <p class="copyright">
-            © 2026 KDBOY Technologies. All rights reserved.
-        </p>
-
-    </footer>
-
+<dialog class="project-modal" aria-labelledby="modal-title">
+<div class="modal-content">
+<button class="modal-close" aria-label="Close project details">×</button>
+<span class="eyebrow">FEATURED PROJECT</span>
+<h2 id="modal-title">COELS</h2>
+<p><strong>Role:</strong> Frontend Developer</p>
+<p><strong>Overview:</strong> Frontend for the College of Education and Legal Studies, built independently.</p>
+<p><strong>Features:</strong> Applicant, student and staff portals; academic schools and programmes; consultancy services portal.</p>
+<p><strong>Technologies:</strong> Next.js, React, TypeScript and Tailwind CSS.</p>
+<a href="https://github.com/kdboy3333/coels-frontend" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View GitHub repository ↗</a>
+</div>
+</dialog>
 </body>
 </html>
